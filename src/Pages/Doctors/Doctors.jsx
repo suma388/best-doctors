@@ -18,11 +18,6 @@ const Doctors = ({ data }) => {
           <Doctor key={doctor.id} doctor={doctor}></Doctor>
         ))}
       </div>
-      <div className="mx-auto w-3xs">
-        <button className="py-4 px-8 font-bold text-xl text-white bg-[#176be4] rounded-full mx-auto hover:bg-[#3f87ec] cursor-pointer">
-          View All Doctors
-        </button>
-      </div>
     </div>
   );
 };
